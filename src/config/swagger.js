@@ -37,6 +37,10 @@ const options = {
       {
         name: 'Roteiros',
         description: 'Gerenciamento dos roteiros do teleprompter.'
+      },
+      {
+        name: 'Sessões',
+        description: 'Telemetria das apresentações para o Painel da Gestão.'
       }
     ],
 

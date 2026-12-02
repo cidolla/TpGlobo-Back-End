@@ -15,7 +15,7 @@ const blocoSchema = new mongoose.Schema({
 
   tipo: {
     type: String,
-    enum: ['fala', 'vinheta', 'pausa', 'orientacao'],
+    enum: ['fala', 'retranca', 'vinheta', 'pausa', 'orientacao'],
     default: 'fala'
   }
 });
