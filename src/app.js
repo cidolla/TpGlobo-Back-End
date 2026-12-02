@@ -6,6 +6,7 @@ const swaggerSpec = require('./config/swagger');
 
 const authRoutes = require('./routes/authRoutes');
 const roteiroRoutes = require('./routes/roteiroRoutes');
+const sessaoRoutes = require('./routes/sessaoRoutes');
 
 const app = express();
 
@@ -16,6 +17,7 @@ app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
 app.use('/api/auth', authRoutes);
 app.use('/api/roteiros', roteiroRoutes);
+app.use('/api/sessoes', sessaoRoutes);
 
 app.get('/', (req, res) => {
   res.json({
